@@ -1,0 +1,6 @@
+[
+  {
+    "Action": ["dynamodb:PutItem"],
+    "Resource": ["arn:aws:dynamodb:us-east-2:115978965265:table/passenger-users"]
+  }
+]

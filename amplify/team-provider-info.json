@@ -1,0 +1,27 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-passengeruserapp-dev-00309-authRole",
+      "UnauthRoleArn": "arn:aws:iam::115978965265:role/amplify-passengeruserapp-dev-00309-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::115978965265:role/amplify-passengeruserapp-dev-00309-authRole",
+      "Region": "us-east-2",
+      "DeploymentBucketName": "amplify-passengeruserapp-dev-00309-deployment",
+      "UnauthRoleName": "amplify-passengeruserapp-dev-00309-unauthRole",
+      "StackName": "amplify-passengeruserapp-dev-00309",
+      "StackId": "arn:aws:cloudformation:us-east-2:115978965265:stack/amplify-passengeruserapp-dev-00309/ee8add20-096c-11ee-8f95-0a17f8ef10a1",
+      "AmplifyAppId": "d3ej2v94d0e96u",
+      "AuthTriggerTemplateURL": "https://s3.amazonaws.com/amplify-passengeruserapp-dev-00309-deployment/amplify-cfn-templates/auth/auth-trigger-cloudformation-template.json"
+    },
+    "categories": {
+      "auth": {
+        "passengeruserappbec7ece4bec7ece4": {}
+      },
+      "function": {
+        "passengeruserappbec7ece4bec7ece4PostAuthentication": {
+          "deploymentBucketName": "amplify-passengeruserapp-dev-00309-deployment",
+          "s3Key": "amplify-builds/passengeruserappbec7ece4bec7ece4PostAuthentication-3344383333554c426671-build.zip"
+        }
+      }
+    }
+  }
+}

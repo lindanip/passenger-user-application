@@ -1,0 +1,16 @@
+{
+  "trigger": true,
+  "modules": [
+    "custom"
+  ],
+  "parentResource": "dillivauserappbec7ece4bec7ece4",
+  "functionName": "dillivauserappbec7ece4bec7ece4PostAuthentication",
+  "resourceName": "dillivauserappbec7ece4bec7ece4PostAuthentication",
+  "parentStack": "auth",
+  "triggerEnvs": "[]",
+  "triggerDir": "/snapshot/repo/build/node_modules/@aws-amplify/amplify-category-auth/provider-utils/awscloudformation/triggers/PostAuthentication",
+  "triggerTemplate": "PostAuthentication.json.ejs",
+  "triggerEventPath": "PostAuthentication.event.json",
+  "roleName": "dillivauserappbec7ece4bec7ece4PostAuthentication",
+  "skipEdit": true
+}
